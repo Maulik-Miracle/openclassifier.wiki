@@ -3,6 +3,13 @@ Welcome to the openclassifier wiki!
 About openclassifier:
 OpenClassifier is an Artificial Neural Network over Core Java, Data Structures. The basic idea is to use this as a platform  have high performance & Low Latency implementation for Machine Learning, Predictive Analytics & Natural Language Processing.
 
+The ANN Code available here is same as used within Commercial Classifier Project. You can refer available documentation and information to extend the OpenClassifier functionality for your use.
+
+A working web version over this can be found at url: http://www.miracleatwork.com/demoapps/classifier/
+ * Menu " Natural Language Processing -> Predictive Analytics
+ * Video: https://www.youtube.com/watch?v=jBh7gu6s0Y4
+You can refer this to understand and work with the openclassifier project, as it has the same ANN Code.
+
 It is branched from Commercial Product "Classifier" within Miracle Software Solutions. The Aim behind making it opensource is to open the Artificial Neural Network implementation to the community and collaborate.
 
 I view this as an candidate for AI Generation 2 Product, with below distinguishing qualities
