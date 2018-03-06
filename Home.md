@@ -21,3 +21,5 @@ The existing code provides below functionality as POC:
 1) Predictive Analytics over semi-structured String Data.
 2) Descriptive Analytics over Any (Unstructured) Data.
 3) Orthoganal Relationship lookup for Institution Profiling.
+
+For additional functions, please put a request or send an email on info@miracleatwork.com
